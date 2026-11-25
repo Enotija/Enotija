@@ -34,7 +34,7 @@ What already works:
 
 A desktop shell I use every day, built on niri (tiling Wayland compositor) and Quickshell (QML).
 The theme switches between day and night at sunset; the wallpaper is a living dot field with rain and snow.
-On an empty desk there is a clock with the weather, a raccoon made of dots that reacts to the cursor, and small holiday decorations.
+On an empty desk there is a clock with the weather, a raccoon made of dots that purrs when you hover over it, and small holiday decorations made of dots.
 It also has a command palette, control center, lock screen, keyboard cheat sheet and quiet UI sounds.
 One design-token file drives all colours, fonts and motion.
 
@@ -46,9 +46,15 @@ One design-token file drives all colours, fonts and motion.
 |---|---|
 | ![Palette](img/shell-palette.png) | ![Control center](img/shell-control-center.png) |
 
-| Keyboard cheat sheet | December: a tree on the desk |
-|---|---|
-| ![Keyboard cheat sheet](img/shell-keys.png) | ![Holiday tree](img/shell-holiday.png) |
+![Keyboard cheat sheet](img/shell-keys.png)
+
+Holidays are drawn from dots on the wallpaper grid, like the raccoon: a tree with blinking baubles (and the new year on top), a gift, a birthday cake, a heart, an Easter egg, bunting, a pumpkin and a ribbon. Dates come from a small JSON file; Easter is calculated.
+
+![Holiday decorations made of dots](img/shell-holiday.png)
+
+The raccoon is made of dots too. Hover the cursor over it and it purrs: eyes turn into arcs, ears go down, a quiet sound plays.
+
+![Raccoon idle and purring](img/shell-raccoon.png)
 
 `QML` · `Quickshell` · `niri` · `Arch Linux` · shell scripting
 
