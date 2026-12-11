@@ -58,7 +58,7 @@ A desktop shell I use every day, built on niri (tiling Wayland compositor) and Q
 
 ## Experience
 
-- **Gurtam (Wialon), Vilnius, 06.2024: QA intern.** Wrote test cases, ran Playwright UI tests and Postman API tests, mapped user journeys and made mock-ups in Miro.
+- **Gurtam (Wialon), Vilnius, 06.2024: QA intern.** Wrote 3 Playwright end-to-end scenarios in TypeScript (SSO login, navigation and a ~30-step smoke test of the admin panel) and ran them in 5 browser configurations (Chrome, Firefox, Safari, mobile) with HTML reports and traces. API tests in Postman, user journeys and mock-ups in Miro.
 - **NagaAI, 07.2025 – 01.2026: product testing (remote, part-time).** Tested the product, including the mobile chat, and reported bugs and UX issues to the team.
 
 ## How I work
